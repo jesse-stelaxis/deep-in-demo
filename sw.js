@@ -4,7 +4,7 @@
 'use strict';
 
 const CACHE = 'peernote-v1';
-const FILES = ["./", "index.html", "manifest.webmanifest", "assets/icon-64.png", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png"];
+const FILES = ["./", "index.html", "manifest.webmanifest", "assets/logo-spin.png", "assets/icon-64.png", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png"];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
