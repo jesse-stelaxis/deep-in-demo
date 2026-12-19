@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Peer Note",
-  "short_name": "Peer Note",
-  "description": "Try Peer Note, deepYN's peer learning app. A demo with sample data: nothing you do leaves your device.",
+  "name": "deep-in",
+  "short_name": "deep-in",
+  "description": "Try deep-in, the peer learning app. A demo with sample data: nothing you do leaves your device.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

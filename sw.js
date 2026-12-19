@@ -1,4 +1,4 @@
-// Peer Note web demo service worker: lets the Home Screen app open offline.
+// deep-in web demo service worker: lets the Home Screen app open offline.
 // Network first, so a new deploy shows up on the next launch; the cache is the fallback when offline.
 // Avatar videos are left to the network: Safari streams them with range requests, which a plain cache can't answer.
 'use strict';
