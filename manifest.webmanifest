@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Peer Note",
+  "short_name": "Peer Note",
+  "description": "Try Peer Note, deepYN's peer learning app. A demo with sample data: nothing you do leaves your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FADCD8",
+  "theme_color": "#F6C3D0",
+  "categories": ["education", "social"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
